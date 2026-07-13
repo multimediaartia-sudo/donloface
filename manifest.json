@@ -1,0 +1,68 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.plasmo.3c1ed2d2.png",
+         "16": "icon16.plasmo.6c567d50.png",
+         "32": "icon32.plasmo.76b92899.png",
+         "48": "icon48.plasmo.aced7582.png",
+         "64": "icon64.plasmo.8bb5e6e0.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "author": "Plasmo Corp. \u003Cfoss@plasmo.com>",
+   "background": {
+      "service_worker": "static/background/index.js"
+   },
+   "content_scripts": [ {
+      "css": [  ],
+      "js": [ "AlbumPhotoDownloader.516208df.js" ],
+      "matches": [ "https://www.facebook.com/*" ]
+   }, {
+      "css": [  ],
+      "js": [ "PostPhotoDownloader.de56ca35.js" ],
+      "matches": [ "https://www.facebook.com/*" ]
+   }, {
+      "css": [  ],
+      "js": [ "MarketplacePhotoDownloader.b3ece556.js" ],
+      "matches": [ "https://www.facebook.com/*" ]
+   }, {
+      "css": [  ],
+      "js": [ "ProfilePhotoDownloader.baab5eb5.js" ],
+      "matches": [ "https://www.facebook.com/*" ]
+   }, {
+      "css": [  ],
+      "js": [ "GroupPhotoDownloader.c59d0878.js" ],
+      "matches": [ "https://www.facebook.com/*" ]
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "icons": {
+      "128": "icon128.plasmo.3c1ed2d2.png",
+      "16": "icon16.plasmo.6c567d50.png",
+      "32": "icon32.plasmo.76b92899.png",
+      "48": "icon48.plasmo.aced7582.png",
+      "64": "icon64.plasmo.8bb5e6e0.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlmvQ44s1MSuyWGSJrRNDlfkY8kTWS+WwxeDgqF1rtVRx4Da59T9hzDp+TM9VxB7HWpqXiPvAn7yWz6qAHuWaC4Xoo+refKdxDyjUoEBENyvIa7WqjmCstd0JvL4rn/+zPaoI6C8YoWbKVJk77q9RhobCKiUeWOLOE88kLayngl9VxtTTN6NJwmuODsJnrg2+nRdkQaIorOQ07EU7Z+zrX/VY6McRBXDQyRX16vYEU9iOhOJb368jysducDXBIx4CadxQJUhxHjIu9DoIaOhI4KoslGXXo7iuGa/Xa/pj5vdHswNpW5xZCsD1FwZddhUEflPvM04XnMowFaTEQSzGmwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extensionName__",
+   "permissions": [ "storage", "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.4",
+   "web_accessible_resources": [ {
+      "matches": [ "https://www.facebook.com/*" ],
+      "resources": [ "dist.ae9fd27b.js", "AlbumPhotoDownloader.95bad065.css", "AlbumPhotoDownloader.93a5d608.png" ]
+   }, {
+      "matches": [ "https://www.facebook.com/*" ],
+      "resources": [ "dist.ae9fd27b.js", "AlbumPhotoDownloader.95bad065.css", "PostPhotoDownloader.8c6f30a6.png" ]
+   }, {
+      "matches": [ "https://www.facebook.com/*" ],
+      "resources": [ "dist.ae9fd27b.js", "AlbumPhotoDownloader.95bad065.css", "PostPhotoDownloader.8c6f30a6.png" ]
+   }, {
+      "matches": [ "https://www.facebook.com/*" ],
+      "resources": [ "dist.ae9fd27b.js", "AlbumPhotoDownloader.95bad065.css", "AlbumPhotoDownloader.93a5d608.png" ]
+   }, {
+      "matches": [ "https://www.facebook.com/*" ],
+      "resources": [ "dist.ae9fd27b.js", "AlbumPhotoDownloader.95bad065.css", "AlbumPhotoDownloader.93a5d608.png" ]
+   } ]
+}
